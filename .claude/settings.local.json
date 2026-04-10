@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:sjipiao.fliggy.com)",
+      "mcp__chrome-devtools__new_page",
+      "mcp__chrome-devtools__take_snapshot",
+      "Bash(cd /d DADP)",
+      "Bash(.venv/Scripts/python.exe fliggy_scraper.py)",
+      "Bash(D:/DADP/.venv/Scripts/python.exe:*)",
+      "Bash(D:/DADP/.venv/Scripts/pip.exe install:*)",
+      "Bash(python:*)",
+      "mcp__chrome-devtools__list_network_requests",
+      "mcp__chrome-devtools__navigate_page",
+      "mcp__chrome-devtools__wait_for",
+      "mcp__chrome-devtools__evaluate_script",
+      "Bash(curl -s \"http://localhost:8000/\")",
+      "Bash(pip list:*)",
+      "Bash(curl:*)",
+      "Bash(taskkill //F //IM python.exe)",
+      "Bash(.venv/Scripts/python.exe -c ':*)",
+      "Bash(taskkill /F /IM python.exe)",
+      "Bash(pip show:*)",
+      "Bash(pip install:*)",
+      "Bash(.venv/Scripts/pip.exe install:*)",
+      "Bash(.venv/Scripts/python.exe -m pip install playwright-stealth)",
+      "Bash(pip freeze:*)",
+      "Bash(\"D:\\\\DADP\\\\.venv\\\\Scripts\\\\pip.exe\" freeze:*)"
+    ]
+  }
+}

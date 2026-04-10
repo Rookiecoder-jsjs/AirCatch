@@ -1,0 +1,14 @@
+{
+  "name": "flight-deals-platform",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && python fliggy_scraper.py"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
