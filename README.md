@@ -16,6 +16,20 @@
 | 多平台比价   | 基于爬虫数据模拟  | 展示比价功能逻辑              |
 | 价格走势图   | 基于历史模拟    | 演示价格趋势展示              |
 
+## 界面展示
+### 首页
+![alt text](image/image.png)
+![alt text](image/image-1.png)
+![alt text](image/image-2.png)
+### 好价
+![alt text](image/image-3.png)
+### 搜索
+![alt text](image/image-4.png)
+### 监控
+![alt text](image/image-5.png)
+### 社区
+![alt text](image/image-6.png)
+![alt text](image/image-7.png)
 ### 为什么选择爬虫而非官方 API？
 
 1. **成本考虑**：各大 OTA（携程、去哪儿、飞猪等）官方 API 通常需要商务合作才能接入，且有严格的调用频率限制
