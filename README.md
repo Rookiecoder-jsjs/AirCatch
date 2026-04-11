@@ -25,6 +25,8 @@
 ![alt text](image/image-3.png)
 ### 搜索
 ![alt text](image/image-4.png)
+![alt text](image/image-8.png)
+![alt text](image/image-9.png)
 ### 监控
 ![alt text](image/image-5.png)
 ### 社区
