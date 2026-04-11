@@ -17,11 +17,15 @@ export const cities: City[] = [
   { code: 'CSX', name: '长沙', nameEn: 'Changsha', pinyin: 'changsha', shortPinyin: 'cs', country: '中国', countryCode: 'CN', popular: true },
   { code: 'KMG', name: '昆明', nameEn: 'Kunming', pinyin: 'kunming', shortPinyin: 'km', country: '中国', countryCode: 'CN', popular: true },
   { code: 'DLC', name: '大连', nameEn: 'Dalian', pinyin: 'dalian', shortPinyin: 'dl', country: '中国', countryCode: 'CN', popular: true },
-  { code: 'TSN', name: '天津', nameEn: 'Tianjin', pinyin: 'tianjin', shortPinyin: 'tj', country: '中国', countryCode: 'CN', popular: false },
+  { code: 'TSN', name: '天津', nameEn: 'Tianjin', pinyin: 'tianjin', shortPinyin: 'tj', country: '中国', countryCode: 'CN', popular: true },
   { code: 'SHE', name: '沈阳', nameEn: 'Shenyang', pinyin: 'shenyang', shortPinyin: 'sy', country: '中国', countryCode: 'CN', popular: false },
   { code: 'HRB', name: '哈尔滨', nameEn: 'Harbin', pinyin: 'haerbin', shortPinyin: 'heb', country: '中国', countryCode: 'CN', popular: false },
   { code: 'NGB', name: '宁波', nameEn: 'Ningbo', pinyin: 'ningbo', shortPinyin: 'nb', country: '中国', countryCode: 'CN', popular: false },
   { code: 'FOC', name: '福州', nameEn: 'Fuzhou', pinyin: 'fuzhou', shortPinyin: 'fz', country: '中国', countryCode: 'CN', popular: false },
+  { code: 'CGO', name: '郑州', nameEn: 'Zhengzhou', pinyin: 'zhengzhou', shortPinyin: 'zz', country: '中国', countryCode: 'CN', popular: true },
+  { code: 'HAK', name: '海口', nameEn: 'Haikou', pinyin: 'haikou', shortPinyin: 'hk', country: '中国', countryCode: 'CN', popular: true },
+  { code: 'SYX', name: '三亚', nameEn: 'Sanya', pinyin: 'sanya', shortPinyin: 'sy', country: '中国', countryCode: 'CN', popular: true },
+  { code: 'URC', name: '乌鲁木齐', nameEn: 'Urumqi', pinyin: 'wulumuqi', shortPinyin: 'wlmq', country: '中国', countryCode: 'CN', popular: true },
 ];
 
 // Popular destinations for discovery

@@ -41,7 +41,7 @@ export function HomePage() {
             </p>
           </div>
 
-          <div className="relative z-30 animate-fade-in-up" style={{ animationDelay: '200ms' }}>
+          <div className="relative z-30">
             <SearchForm />
           </div>
 
